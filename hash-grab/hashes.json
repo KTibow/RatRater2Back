@@ -4099,5 +4099,11 @@
     "hash": "18e56acfb1f90cb5443c5b28ad9b29609d08b8762da635145d49ba25c3c5891c",
     "source": "github releases",
     "recent": true
+  },
+  {
+    "file": "SkyCofl-2.0.4-Fabric-26.2.jar",
+    "hash": "0a502271d513a081152e1fc4477053dcfa099f46540b77f0557e2c365edd19ab",
+    "source": "github releases",
+    "recent": true
   }
 ]
