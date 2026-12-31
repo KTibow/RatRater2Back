@@ -4135,5 +4135,11 @@
     "hash": "2fc5ce28d35f153d722dab1fce6c9156903b21d3838c08715501d47fcb7fb03d",
     "source": "github releases",
     "recent": true
+  },
+  {
+    "file": "SkyHanni-9.13.0-mc26.2.jar",
+    "hash": "3839d0fd1eaf3281d34cd402f40080ce78c195f6b5b2b2a6e7b2bb5bc13be6cf",
+    "source": "github releases",
+    "recent": true
   }
 ]
